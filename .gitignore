@@ -1,0 +1,4 @@
+.env
+Data
+chunks.json
+embeddings.npz
